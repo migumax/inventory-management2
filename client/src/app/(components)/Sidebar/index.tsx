@@ -63,7 +63,7 @@ const Sidebar = () => {
                     }`}
             >
                 <Image
-                    src="https://s3-inventorymanagement.s3.eu-central-1.amazonaws.com/logo.png"
+                    src="https://s3-inventorymanagement333.s3.eu-central-1.amazonaws.com/logo.png"
                     alt="logo"
                     width={25}
                     height={25}

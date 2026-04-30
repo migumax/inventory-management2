@@ -150,7 +150,7 @@ http://yourInvokeURL from API Gateway
             "Effect": "Allow",
             "Principal": "*",
             "Action": "s3:GetObject",
-            "Resource": "arn:aws:s3:::s3-inventorymanagement/*"
+            "Resource": "arn:aws:s3:::s3-inventorymanagement333/*"
         }
     ]
    }
